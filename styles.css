@@ -4,3 +4,13 @@
 .student-results,.student-task-list{display:flex;flex-direction:column;gap:10px;margin-top:15px;max-height:50vh;overflow:auto}.student-entry{display:flex;flex-direction:column;align-items:flex-start;gap:5px;padding:13px 15px;width:100%;border:1px solid #e8dfe7;border-radius:12px;background:#fff;cursor:pointer;text-align:left}.student-entry:hover{background:#faf2f8}.student-entry small,.student-task small,.student-summary{color:#817782}.student-back{border:0;background:transparent;cursor:pointer;margin:8px 0}.student-filters{display:flex;gap:6px;flex-wrap:wrap;margin:14px 0}.student-filters button{border:1px solid #e4dce4;background:white;border-radius:9px;padding:8px 10px;cursor:pointer}.student-filters button.selected{background:#f5e2ee;border-color:#cf709a}.student-task{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid #e8dfe7;border-radius:12px;padding:12px}.student-task label{display:flex;align-items:flex-start;gap:10px;flex:1;min-width:0}.student-task label span{display:flex;flex-direction:column;gap:5px;overflow-wrap:anywhere}.student-task>button{cursor:pointer}.student-task .done{text-decoration:line-through;opacity:.65}
 
 .payment-history{display:grid;gap:9px;margin-top:16px}.payment-history-item{border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:10px;justify-content:space-between;align-items:center}.payment-history-item span{display:grid;gap:5px}.payment-history-item small,.payment-note{font-size:11px;color:var(--muted)}.payment-history-item strong{font-size:12px;text-align:right;max-width:45%}.top-finance button+button{margin-left:5px}
+
+/* Payment history filters */
+.payment-filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:16px;align-items:end}
+.payment-filters label{display:flex;flex-direction:column;gap:6px;min-width:0;font-size:12px;color:var(--muted)}
+.payment-filters label:first-child{grid-column:1/-1}
+.payment-filters input{width:100%;min-width:0;border:1px solid var(--line);border-radius:9px;padding:10px;background:white;color:var(--ink);font:inherit;font-size:14px}
+.payment-filters button{border:1px solid var(--line);border-radius:9px;background:var(--soft);color:var(--ink);padding:10px;grid-column:1/-1}
+.payment-history-count{color:var(--muted);font-size:12px;margin:12px 0 0}
+.payment-history{max-height:42vh;overflow-y:auto}
+@media(max-width:550px){.payment-history-item{flex-direction:column;align-items:stretch}.payment-history-item strong{text-align:left;max-width:100%}}
